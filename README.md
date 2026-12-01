@@ -1,3 +1,10 @@
+## At a glance
+
+- **Built:** a two-tier app with Nginx, Flask and PostgreSQL, running in Docker Compose
+- **Automated:** tests, lint, image build and push, and an optional deploy job (GitHub Actions)
+- **Monitored:** Prometheus, Grafana and two alert rules
+- **Honest status:** local stack and pipeline are tested; the real AWS server is not tested yet (see the table below)
+
 # Task Tracker: a small DevOps practice project
 
 A tiny two-tier web app (Nginx, a Flask API, PostgreSQL) used to practise the full DevOps path: containers, server preparation, infrastructure as code, a CI/CD pipeline, and monitoring. Everything is in this one repository, so a single `git clone` gives you the app, the infrastructure, the scripts, and the pipeline.
